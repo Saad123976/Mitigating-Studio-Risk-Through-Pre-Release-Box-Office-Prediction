@@ -1,6 +1,6 @@
 # Mitigating Studio Risk Through Pre-Release Box Office Prediction
 
-A comparative machine learning evaluation testing whether pre-release film metadata can predict commercial success—defined as achieving at least a **2.5x** return on production budget—prior to theatrical release.
+A comparative machine learning evaluation testing whether pre-release film metadata can predict commercial success-defined as achieving at least a **2.5x** return on production budget—prior to theatrical release.
 
 ---
 
