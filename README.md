@@ -45,10 +45,10 @@ Film production requires substantial upfront capital before audience reception o
 
 ## Repository Contents
 
-* `box_office_prediction.ipynb` — Complete Jupyter Notebook containing raw EDA, data cleaning, feature engineering, model tuning, and evaluation.
-* `filtered_movies.csv` — Cleaned 615-row dataset used for feature engineering and model training.
-* `requirements.txt` — Python package dependencies required to reproduce the analysis.
-* `.gitignore` — Excludes the full 1.37M-row raw dataset (`>100 MB`) from version control.
+* `box_office_prediction.ipynb` - Complete Jupyter Notebook containing raw EDA, data cleaning, feature engineering, model tuning, and evaluation.
+* `filtered_movies.csv` - Cleaned 615-row dataset used for feature engineering and model training.
+* `requirements.txt` - Python package dependencies required to reproduce the analysis.
+* `.gitignore` - Excludes the full 1.37M-row raw dataset (`>100 MB`) from version control.
 
 ---
 
