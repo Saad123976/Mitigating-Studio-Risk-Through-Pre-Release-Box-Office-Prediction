@@ -60,6 +60,6 @@ Film production requires substantial upfront capital before audience reception o
 pip install -r requirements.txt
 ```
 
-2. **Dataset Note:** Due to GitHub's 100 MB file-size limit, the raw 1.37M-row TMDB dataset is excluded from this repository.
-   * All raw exploratory charts and summary tables are already saved in the executed cells of `box_office_prediction.ipynb`.
-   * To run the feature engineering and modeling sections directly without downloading the full dataset, load `filtered_movies.csv` into `filtered_df` starting at **Section 4**.
+2. **Dataset Source & Reproduction:**
+   * **Raw Dataset:** The full 1.37M-row raw dataset is sourced from the [Full TMDB Movies Dataset on Kaggle](https://www.kaggle.com/datasets/asaniczka/tmdb-movies-dataset-2023-930k-movies). Due to GitHub's 100 MB file-size limit, the raw file is excluded from version control via `.gitignore`, though all raw exploratory charts and summary tables remain saved in the executed cells of `box_office_prediction.ipynb`.
+   * **Quick Reproduction:** To run the feature engineering and modeling pipeline (`Sections 4–6`) immediately without downloading the full Kaggle archive, load the included `filtered_movies.csv` (`n = 615`) directly into `filtered_df`.
