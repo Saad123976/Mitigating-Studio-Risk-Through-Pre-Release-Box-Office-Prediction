@@ -1,0 +1,4 @@
+data/raw/
+output.xls
+*.csv
+!data/filtered_movies.csv
